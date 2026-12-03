@@ -1,0 +1,6 @@
+*.cdslck
+*.cdslck.*
+*.tmp
+*.swp
+*~
+*.log
